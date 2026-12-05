@@ -1,0 +1,13 @@
+[
+    {
+        "id": "Menuka",
+        "gender": "Male",
+        "gender_probability": 0.9516223655297206,
+        "samples": {
+            "Frontal": 30,
+            "Left": 56,
+            "Right": 56
+        },
+        "registration_date": "2026-12-05 21:04:38"
+    }
+]

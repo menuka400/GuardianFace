@@ -1,0 +1,12 @@
+opencv-python
+numpy
+torch
+torchvision
+ultralytics
+insightface
+onnxruntime-gpu  # use onnxruntime if you have no GPU
+mediapipe
+pyttsx3
+scikit-learn
+psutil
+GPUtil

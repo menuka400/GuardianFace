@@ -1,0 +1,7 @@
+/yolov11m-face.ptface_database.json
+face_database.db
+user_data.json
+real_outputs*.zip
+*.pt
+venv/
+__pycache__/
