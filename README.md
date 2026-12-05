@@ -13,8 +13,6 @@ You register once by looking straight and then turning your head left and right.
 
 [![GuardianFace demo video](https://img.youtube.com/vi/92jSc4CMgZU/maxresdefault.jpg)](https://youtu.be/92jSc4CMgZU)
 
-**Watch on YouTube:** https://youtu.be/92jSc4CMgZU
-
 The demo shows guided registration (sped up 2x), then live recognition. Only one user is registered, so the faces on the phone are correctly shown as **Unknown**.
 
 ![Recognition screenshot](assets/recognition_demo.jpg)
