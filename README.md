@@ -9,7 +9,6 @@ You register once by looking straight and then turning your head left and right.
 ## Demo
 
 > The video is hosted on YouTube because it is too large for GitHub. Click the thumbnail to watch.
-> If the thumbnail is blank, YouTube is still processing the upload. Use the link below it.
 
 [![GuardianFace demo video](https://img.youtube.com/vi/92jSc4CMgZU/maxresdefault.jpg)](https://youtu.be/92jSc4CMgZU)
 
